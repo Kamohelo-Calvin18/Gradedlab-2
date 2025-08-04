@@ -1,0 +1,40 @@
+.card-component{
+  border: 2px solid black;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  align-items: center;
+  max-width: 400px;
+  margin: 10px;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3);
+  border-left: 1em solid black;
+  border-left-color: black;
+
+  background-color: rgb(128, 128, 128);
+}
+
+body{
+  background-color: rgba(60, 60, 60, 0.8); 
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+img{
+ max-width: 200px;
+ max-height: 250px;
+ border-radius: 8px;
+}
+
+h3{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.App-header{
+  font-size: large;
+  color: black;
+}
+
+
